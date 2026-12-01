@@ -1,5 +1,5 @@
 ---
-title: Uncertainty Quantification: Ideals, realizations and how to measure them
+title: "Uncertainty Quantification: Ideals, realizations and how to measure them"
 ---
 # Introduction
 As Bayesian deep learning methods become bigger and better, it becomes increasingly relevant to ask: are they ready for the real world? Why do we need UQ, and do existing methods fulfil this need?
