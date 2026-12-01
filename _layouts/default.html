@@ -8,6 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     {% feed_meta %}
     {% seo %}
+    {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
 </head>
 
 <body>

@@ -1,7 +1,17 @@
 collections:
   research:
+  docs:
+    output: true
+    permalink: /docs/:path/
 
 defaults:
+  - scope:
+      path: ""
+      type: "docs"
+    values:
+      layout: "default"
+      sitemap: false
+      noindex: true
   - scope:
       path: ""
       type: "authors"
